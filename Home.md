@@ -1,1 +1,2 @@
-**## Welcome to the OpenVOGEL wiki!**
+# Welcome to the Open VOGEL wiki!
+
