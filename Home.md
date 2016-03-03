@@ -1,2 +1,2 @@
-# Welcome to the Open VOGEL!
+# Welcome to Open VOGEL!
 
