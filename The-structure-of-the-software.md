@@ -1,1 +1,1 @@
-The structure
+(I'll be giving here information about how the software works)
