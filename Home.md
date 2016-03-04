@@ -9,4 +9,4 @@ VOGEL can be described as a medium-advanced solution, simple but powerful at the
 
 With VOGEL you can create, modify and simulate an aircraft model or a wind turbine within minutes thanks to its user friendly GUI and versatile calculation core. You don't need any external geometry generator or post-processing unit, it is all included and integrated in one package. There is no limit in the number of surfaces that you can add, or limitations in the performance of the calculation core.
 
-If you are studying aerodynamics or doing research, you might be more interested in the science behind the software than in using it. Open VOGEL gives you the chance to access the source code and learn from it. You can also bring improvements of any type or new features that could be beneficial for your project and other users.
+If you are studying aerodynamics or doing research, you might be more interested in the science behind the software than in using it. Unlike closed applications, Open VOGEL gives you the chance to access the source code and learn from it. You can also bring improvements of any type or new features that could be beneficial for your project and other users.
