@@ -1,5 +1,7 @@
 # Welcome to Open VOGEL!
 
+## A project of scientific cooperation
+
 VOGEL is an innovative open source project that gives students, researchers and small companies from all over the world, free access to basic software for aerodynamics. The idea is to give them all the chance to spark the development of their own projects, which might become great solutions in the future and make from our world a better place. This project is also encouraging students to become more involved in these wonderful areas of the aeronautical science, increasing our collective scientific knowledge. 
 Everyone is invited to use VOGEL: professionals, professors, students and hobbyists.
 
