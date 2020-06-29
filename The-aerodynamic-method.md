@@ -1,1 +1,0 @@
-The aerodynamic method
